@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account & Data Deletion Request - API Box</title>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1E1E1E;
+            --accent-color: #FF6C37;
+            --text-primary: #FFFFFF;
+            --text-secondary: #B0B0B0;
+            --border-color: #2D2D2E;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 750px;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 24px;
+        }
+        .header h1 {
+            color: var(--accent-color);
+            font-size: 26px;
+            margin-bottom: 6px;
+        }
+        .header p {
+            color: var(--text-secondary);
+            font-size: 14px;
+            margin: 0;
+        }
+        .section {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            padding: 22px;
+            margin-bottom: 20px;
+            border: 1px solid var(--border-color);
+        }
+        h2 {
+            color: var(--accent-color);
+            font-size: 18px;
+            margin-top: 0;
+            margin-bottom: 12px;
+        }
+        p, li {
+            color: var(--text-secondary);
+            font-size: 14px;
+        }
+        ol, ul {
+            padding-left: 20px;
+            margin-bottom: 10px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        a {
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .contact-box {
+            background: rgba(255, 108, 55, 0.1);
+            border-left: 4px solid var(--accent-color);
+            padding: 16px 20px;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+        .footer {
+            text-align: center;
+            font-size: 12px;
+            color: var(--text-secondary);
+            margin-top: 30px;
+            padding-top: 15px;
+            border-top: 1px solid var(--border-color);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Account & Data Deletion Request</h1>
+            <p>API Box &bull; Data Erasure Policy</p>
+        </div>
+
+        <div class="section">
+            <h2>1. In-App Instant Account Deletion</h2>
+            <p>If you have the API Box mobile application installed on your device, you can instantly delete your account and all associated cloud data at any time:</p>
+            <ol>
+                <li>Open the <strong>API Box</strong> app.</li>
+                <li>Tap <strong>Settings</strong> (Gear Icon).</li>
+                <li>Scroll down to the <strong>Account</strong> section.</li>
+                <li>Tap <strong>Delete Account</strong> and confirm the action.</li>
+            </ol>
+            <p>This action immediately wipes your profile, saved request collections, custom environment variables, vault keys, and notification history from our Firebase servers.</p>
+        </div>
+
+        <div class="section">
+            <h2>2. Web Deletion Request (If App is Uninstalled)</h2>
+            <p>If you have uninstalled the app or cannot log in, you can request full account deletion via email:</p>
+            <div class="contact-box">
+                <p><strong>Send Email To:</strong> <a href="mailto:resonexgiveaway@gmail.com?subject=API%20Box%20Account%20Deletion%20Request">resonexgiveaway@gmail.com</a></p>
+                <p><strong>Subject Line:</strong> API Box Account Deletion Request</p>
+                <p><strong>Required Details:</strong> Please send the email from the Google account associated with your API Box profile, or specify your account Email address.</p>
+            </div>
+            <p style="margin-top: 12px;">Upon receiving your request, our support team will permanently delete your account profile and all cloud data within <strong>48 hours</strong> and send you a confirmation email.</p>
+        </div>
+
+        <div class="section">
+            <h2>3. What Data Is Deleted?</h2>
+            <p>Executing an account deletion permanently deletes:</p>
+            <ul>
+                <li>User profile details (UID, Email, Name, Profile Picture URL).</li>
+                <li>All saved API Request Collections and individual request history.</li>
+                <li>All custom Environment variables and Vault parameters.</li>
+                <li>Channel subscription history and Push Notification tokens (FCM).</li>
+            </ul>
+            <p><em>Note: No residual backups or archived user data are retained after account deletion.</em></p>
+        </div>
+
+        <div class="footer">
+            &copy; 2026 API Box (Resonex). All Rights Reserved.
+        </div>
+    </div>
+</body>
+</html>
